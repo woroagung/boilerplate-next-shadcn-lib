@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Agentic Boilerplate
 
-## Getting Started
+Welcome to the **Next.js Agentic Boilerplate**. This is a scalable, feature-based frontend template designed to be built and maintained by Agentic AI.
 
-First, run the development server:
+This repository **only contains the frontend application**. The backend API is designed to be built separately (e.g., using Go).
 
+## 🚀 Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **UI Components**: [Shadcn UI](https://ui.shadcn.com/)
+- **Forms & Validation**: `react-hook-form` + `zod`
+- **Data Tables**: `@tanstack/react-table`
+- **Date Handling**: `date-fns`
+- **Internationalization**: `next-intl`
+- **Charts**: `recharts`
+- **Notifications**: `sonner`
+
+---
+
+## 🤖 Agentic AI Integrations
+
+This project is optimized for an Agentic AI workflow. To ensure strict adherence to architecture and design decisions without constant prompt iteration, the project ships with `.agent/skills/`.
+
+These **skills** guide the AI (and any new developers) on how to properly contribute to the codebase. If you are updating architecture, **update the agent skills first**.
+
+### Available Skills Directory:
+1. **Project Introduction**
+   - Contains the core mission of the project, defining high-level features and rules.
+   - Establishes the rule that this is a frontend-only repository.
+   
+2. **Frontend Technical Guidelines**
+   - Outlines the directory structure, strictly adopting a `src/features/` domain-driven modular approach over a monolithic `components/` folder.
+   - Enforces clean routing by hiding role paths (e.g., dynamically rendering UI in `/dashboard`).
+   
+3. **UI & Library Stack**
+   - Mandates the use of Shadcn UI as the base design component foundation.
+   - Enforces specific utility choices like `react-hook-form`, `zod`, `clsx`, and `tailwind-merge` (`cn()`) to maintain a consistent tech stack.
+
+## 📁 Getting Started
+
+### Prerequisites
+- Node.js (v20+)
+- npm / pnpm / yarn
+
+### Installation
 ```bash
+# Install dependencies
+npm install
+
+# Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
